@@ -1,0 +1,1 @@
+ALTER TABLE `invoices` ADD `vat_rate_bp` integer DEFAULT 2200 NOT NULL;

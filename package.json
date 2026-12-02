@@ -1,0 +1,26 @@
+{
+  "name": "sater",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Gestionale per consorzio di aziende: clienti, contabilità e debiti",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "concurrently -n api,web -c cyan,magenta \"npm run dev -w @sater/api\" \"npm run dev -w @sater/web\"",
+    "build": "npm run build -w @sater/web && npm run build -w @sater/api",
+    "start": "npm run start -w @sater/api",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "db:generate": "npm run db:generate -w @sater/api",
+    "db:migrate": "npm run db:migrate -w @sater/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "typescript": "~5.9.3"
+  }
+}
