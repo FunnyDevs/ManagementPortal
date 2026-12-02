@@ -8,3 +8,6 @@ data/*.db
 data/*.db-*
 .DS_Store
 .idea/
+
+# Dati di esempio forniti dal cliente (possono contenere dati reali)
+docs/*.xlsx
